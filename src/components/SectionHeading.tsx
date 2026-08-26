@@ -10,7 +10,7 @@ export default function SectionHeading({
   return (
     <div className="mb-10">
       <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-signal">
-        // {eyebrow}
+        {`// ${eyebrow}`}
       </p>
       <h2 className="font-display text-3xl font-medium text-ink md:text-4xl">
         {title}
